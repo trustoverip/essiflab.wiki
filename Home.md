@@ -1,1 +1,1 @@
-Welcome to the essiflab-terms wiki!
+Welcome to the eSSIF-Lab terms wiki.
